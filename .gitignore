@@ -1,0 +1,15 @@
+# Yerel çalışma / rapor notları (GitHub'a gönderilmez)
+RAPOR_NOTLARI.md
+BMM4111_Donem_Odevi (f26).pdf
+
+# Ayrı kaydedilen grafik dosyaları (notebook içinde zaten gömülüdür)
+*.png
+
+# Python ve Jupyter geçici dosyaları
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
